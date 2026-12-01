@@ -63,10 +63,15 @@ Projects, ideas and everything that's currently on my mind — from tech and ele
 - **[DnfSetup](https://github.com/TechnikWeber/DnfSetup)** — set up Fedora after installation from one window: codecs, drivers, Flathub
 - **[DnfPilot](https://github.com/TechnikWeber/DnfPilot)** — update Fedora with dnf and Flatpak from a small window with a repair menu
 - **[DCIMDock](https://github.com/TechnikWeber/DCIMDock)** — copy iPhone photos and videos to the PC over USB, only new files, never overwriting
+- **[BladePilot](https://github.com/TechnikWeber/BladePilot)** — cutting software for Silhouette Portrait and Cameo machines, Linux first
+- **[PenBridge](https://github.com/TechnikWeber/PenBridge)** — run the tiptoi® Manager on Linux with Wine, including USB pen detection
 - **[bible-verse-widget](https://github.com/TechnikWeber/bible-verse-widget)** — a daily Bible verse for KDE Plasma and Cinnamon
+- **[advanced-radio-player](https://github.com/TechnikWeber/advanced-radio-player)** — fork: KDE Plasma 6 plasmoid that follows the default audio output
+- **[gamepad-osk](https://github.com/TechnikWeber/gamepad-osk)** — fork: keyboard and mouse on Linux with a game controller
 - **[linux-desktop-destroyer](https://github.com/TechnikWeber/linux-desktop-destroyer)** — the 90s Desktop Destroyer classic for Linux
 - **[sane-linux-scanner-app](https://github.com/TechnikWeber/sane-linux-scanner-app)** — scan with any SANE scanner straight into Paperless-ngx
 - **[minecraft-server-guide](https://github.com/TechnikWeber/minecraft-server-guide)** — Minecraft Bedrock and Java+Bedrock crossplay servers on Debian/Ubuntu, with updates, backups and a kids' profile (in German)
+- **[MobTag](https://github.com/TechnikWeber/MobTag)** — fork: mob health tags for Paper servers, tuned for Java + Bedrock crossplay
 
 #### 📦 Odds and ends
 - **[snippets](https://github.com/TechnikWeber/snippets)** — short scripts and small examples
