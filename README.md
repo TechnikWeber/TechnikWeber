@@ -65,6 +65,7 @@ Projects, ideas and everything that's currently on my mind — from tech and ele
 - **[DCIMDock](https://github.com/TechnikWeber/DCIMDock)** — copy iPhone photos and videos to the PC over USB, only new files, never overwriting
 - **[BladePilot](https://github.com/TechnikWeber/BladePilot)** — cutting software for Silhouette Portrait and Cameo machines, Linux first
 - **[PenBridge](https://github.com/TechnikWeber/PenBridge)** — run the tiptoi® Manager on Linux with Wine, including USB pen detection
+- **[FotoweltBridge](https://github.com/TechnikWeber/FotoweltBridge)** — run the ROSSMANN Fotowelt Software on Linux with Wine, start crash fixed
 - **[bible-verse-widget](https://github.com/TechnikWeber/bible-verse-widget)** — a daily Bible verse for KDE Plasma and Cinnamon
 - **[advanced-radio-player](https://github.com/TechnikWeber/advanced-radio-player)** — fork: KDE Plasma 6 plasmoid that follows the default audio output
 - **[gamepad-osk](https://github.com/TechnikWeber/gamepad-osk)** — fork: keyboard and mouse on Linux with a game controller
