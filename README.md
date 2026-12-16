@@ -27,6 +27,8 @@ Projects, ideas and everything that's currently on my mind — from tech and ele
 - **[percolation-theory-simulator](https://github.com/TechnikWeber/percolation-theory-simulator)** — zombie apocalypse as a percolation phase transition · [try it](https://technikweber.github.io/percolation-theory-simulator/)
 
 #### 📡 Radio, remote control and IoT
+- **[OpenShortWave](https://github.com/TechnikWeber/OpenShortWave)** — open SSB transceiver for 80, 40, 20 and 10 m with a polar transmitter, RP2350 and Si5351 · [3D model](https://technikweber.github.io/OpenShortWave/3d/)
+- **[Rapport360](https://github.com/TechnikWeber/Rapport360)** — calm amateur radio logbook for Linux, Windows and macOS, with uploads to LoTW, eQSL, QRZ.com, Club Log and DCL
 - **[AXLink](https://github.com/TechnikWeber/AXLink)** — IPv4 over AX.25 packet radio with KISS radios such as the Quansheng UV-K5
 - **[AXLink-TNC](https://github.com/TechnikWeber/AXLink-TNC)** — KISS TNC app for the F4HWN firmware on the UV-K1/UV-K5 V3, built for IP over AX.25
 - **[uv-k1-k5v3-aprs-firmware](https://github.com/TechnikWeber/uv-k1-k5v3-aprs-firmware)** — fork: APRS messenger firmware for the Quansheng UV-K1/UV-K5 V3 · [web flasher](https://technikweber.github.io/uv-k1-k5v3-aprs-firmware/)
@@ -39,6 +41,7 @@ Projects, ideas and everything that's currently on my mind — from tech and ele
 - **[esp-drone](https://github.com/TechnikWeber/esp-drone)** — ESP32 drone with browser control and staged failsafe · [web flasher](https://technikweber.github.io/esp-drone/)
 
 #### 🔧 Hardware and embedded
+- **[spdif-8x1-rca](https://github.com/TechnikWeber/spdif-8x1-rca)** — coaxial S/PDIF switch, eight inputs to one output, with relays and 74HC logic, no microcontroller · [3D model](https://technikweber.github.io/spdif-8x1-rca/)
 - **[DiceCore](https://github.com/TechnikWeber/DiceCore)** — reads real dice with a camera on a Raspberry Pi
 - **[IRescue](https://github.com/TechnikWeber/IRescue)** — brute-force a lost IR remote with an ESP32 · [web flasher](https://technikweber.github.io/IRescue/)
 - **[convertible-keyboard-pcb](https://github.com/TechnikWeber/convertible-keyboard-pcb)** — full-size keyboard PCB with a snap-off numpad
