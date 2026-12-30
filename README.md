@@ -9,7 +9,7 @@ I build open-source hardware and software, from circuit boards and firmware to d
 
 ### 📡 Amateur radio, remote control and IoT
 
-- **[OpenShortWave](https://github.com/TechnikWeber/OpenShortWave)** — open SSB transceiver design for 80, 40, 20 and 10 m with a polar transmitter · [3D model](https://technikweber.github.io/OpenShortWave/3d/)
+- **[OpenShortWave](https://github.com/TechnikWeber/OpenShortWave)** — open-source all-mode HF transceiver design for 80, 40, 20 and 10 m with a 5 W or 25 W polar transmitter · [3D model](https://technikweber.github.io/OpenShortWave/3d/)
 - **[Rapport360](https://github.com/TechnikWeber/Rapport360)** — amateur radio logbook for Linux, Windows and macOS with LoTW, eQSL and QRZ uploads
 - **[uv-k1-k5v3-aprs-firmware](https://github.com/TechnikWeber/uv-k1-k5v3-aprs-firmware)** — F4HWN firmware fork with APRS messaging for the Quansheng UV-K1/UV-K5 V3 · [web flasher](https://technikweber.github.io/uv-k1-k5v3-aprs-firmware/)
 
