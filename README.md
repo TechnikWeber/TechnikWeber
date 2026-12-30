@@ -5,7 +5,7 @@ I build open-source hardware and software, from circuit boards and firmware to d
 
 [📻 My blog (in German)](https://technikweber.github.io) · [LinkedIn](https://www.linkedin.com/in/TechnikWeber/) · [☕ Support my work on Ko-fi](https://ko-fi.com/technikweber)
 
-## Projects
+## Featured Projects
 
 ### 📡 Amateur radio, remote control and IoT
 
