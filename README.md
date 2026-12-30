@@ -6,6 +6,8 @@ I enjoy building things from hardware and firmware to full software applications
 
 📻 Licensed radio amateur — callsign **DL4PW**.
 
+[Connect on LinkedIn](https://www.linkedin.com/in/TechnikWeber/) · [☕ Support my open-source software and hardware work on Ko-fi](https://ko-fi.com/technikweber)
+
 ---
 
 ### ✍️ Read my blog (in German) → **[Philipps Blog](https://technikweber.github.io)**
