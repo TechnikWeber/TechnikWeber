@@ -3,7 +3,7 @@
 I'm an **electronics technician**, **developer** and **radio amateur (DL4PW)**.
 I build open-source hardware and software, from circuit boards and firmware to desktop and browser apps.
 
-[📻 My blog (in German)](https://technikweber.github.io) · [LinkedIn](https://www.linkedin.com/in/TechnikWeber/) · [☕ Support my work on Ko-fi](https://ko-fi.com/technikweber)
+[📻 My blog (in German)](https://technikweber.github.io) · [💬 Discord](https://discord.gg/KsQeNTcgbB) · [LinkedIn](https://www.linkedin.com/in/TechnikWeber/) · [☕ Support my work on Ko-fi](https://ko-fi.com/technikweber)
 
 ## Featured Projects
 
