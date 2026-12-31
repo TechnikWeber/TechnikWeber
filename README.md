@@ -3,7 +3,12 @@
 I'm an **electronics technician**, **developer** and **radio amateur (DL4PW)**.
 I build open-source hardware and software, from circuit boards and firmware to desktop and browser apps.
 
-[📻 My blog (in German)](https://technikweber.github.io) · <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a> · [LinkedIn](https://www.linkedin.com/in/TechnikWeber/) · [☕ Support my work on Ko-fi](https://ko-fi.com/technikweber)
+<p>
+  <a href="https://technikweber.github.io"><img alt="My blog in German" src="https://img.shields.io/badge/Blog-Deutsch-E66A18?logo=rss&amp;logoColor=white"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/TechnikWeber/"><img alt="TechnikWeber on LinkedIn" src="https://img.shields.io/badge/LinkedIn-TechnikWeber-0A66C2"></a>
+  <a href="https://ko-fi.com/technikweber"><img alt="Support my work on Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?logo=kofi&amp;logoColor=white"></a>
+</p>
 
 ## Featured Projects
 
